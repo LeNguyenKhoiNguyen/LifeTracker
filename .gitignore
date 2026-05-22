@@ -1,0 +1,29 @@
+# Thư viện tải về (Bắt buộc phải chặn)
+node_modules/
+
+# Môi trường và bảo mật (Bắt buộc phải chặn)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# File rác của Google Stitch / Agent
+.stitch/
+
+# Thư mục build đầu ra khi xuất bản web
+dist/
+build/
+out/
+
+# File rác của hệ điều hành (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Log lỗi khi chạy lệnh npm
+*.log
+npm-debug.log*
+
+# Cấu hình riêng của các IDE khác (nếu có)
+.vscode/
+.idea/
